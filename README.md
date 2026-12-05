@@ -1,7 +1,10 @@
 # Canon
 
 <p align="center">
-  <img src="docs/canon-logo.png" alt="Canon" width="160" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/canon-logo-dark.png" />
+    <img src="docs/canon-logo.png" alt="Canon" width="160" />
+  </picture>
 </p>
 
 **Canonical baseline for building with AI agents – rules, standards, and CI with enough firepower to enforce them.**
@@ -173,6 +176,7 @@ ADOPT.md                  ← start here if you only use AI chat
 README.md                 This file
 LICENSE                   MIT
 docs/canon-logo.png       Logo (source mark)
+docs/canon-logo-dark.png  Logo, inverted on a transparent background (dark mode)
 docs/canon-logo.svg       Same mark (SVG wrapper)
 docs/canon-social.png     Social preview 1280×640
 docs/canon-social.svg     Social preview SVG
