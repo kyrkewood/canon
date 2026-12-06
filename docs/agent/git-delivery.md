@@ -25,3 +25,14 @@ Commit incrementally on a feature branch, not one giant commit at the end. Commi
 ## Fix forward or roll back
 
 If the last slice is clearly wrong, prefer reverting that commit or branch tip and retrying cleanly over stacking compensatory patches. Fix forward when the mistake is small and local. Don't delete others' branches or work without an explicit ask.
+
+## Conflicts and 'merge next'
+
+Resolve a conflict only on the PR about to merge. Fixing one that will wait just makes it conflict again after the next merge. Exception: the PR you are still working on in this session.
+
+**'merge next'** is a 'merge …' for exactly one PR: the oldest open PR to the default branch with green checks and no unresolved review. **'merge #N'** names it instead. For that PR:
+
+1. Merge the base branch into it. Do not rebase or force-push.
+2. Resolve conflicts so both sides keep what their PR descriptions say they do. If you can't tell what one side wanted, stop and end with `Needs you:`.
+3. Push, wait for checks, and merge once they are green. If they fail, fix or stop – do not merge.
+4. Report which PR merged and which open PRs now conflict. Do not resolve those.
